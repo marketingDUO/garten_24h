@@ -1,3 +1,17 @@
+# BEGIN GARTEN CONTENT REDIRECTS
+<IfModule mod_alias.c>
+RedirectMatch 301 ^/ladengeschaeft/?$ /kontakt
+RedirectMatch 301 ^/ladengeschaeft\.html/?$ /kontakt
+RedirectMatch 301 ^/news-einzelseiten-layout/automatische-bewaesserung-fuer-ihren-garten/?$ /gartenwissen/bewaesserungsanlage-richtig-einstellen
+RedirectMatch 301 ^/news-einzelseiten-layout/warum-eine-hunter-oder-rainbird-bewaesserungsanlage-genau-das-richtige-fuer-ihren-garten-ist/?$ /gartenwissen/hunter-rain-bird-bewaesserung-planen
+RedirectMatch 301 ^/news-einzelseiten-layout/wie-funktioniert-eine-bewaesserungsanlage/?$ /gartenwissen/welcher-regner-passt-zum-garten
+RedirectMatch 301 ^/news-einzelseiten-layout/pflege-einer-bewaesserungsanlage/?$ /gartenwissen/bewaesserungsanlage-winterfest-machen
+RedirectMatch 301 ^/news-einzelseiten-layout/hochwertige-poolchemie-von-bayrol/?$ /Poolbau
+RedirectMatch 301 ^/news-einzelseiten-layout/poolwasser-analyse/?$ /Poolbau
+RedirectMatch 301 ^/news-einzelseiten-layout/wann-muss-ich-duengen/?$ /gartenwissen/rollrasen-vorteile-nachteile
+RedirectMatch 301 ^/news-einzelseiten-layout/zisterne-fuer-den-garten/?$ /zisterne
+</IfModule>
+# END GARTEN CONTENT REDIRECTS
 DirectoryIndex index.html
 
 <IfModule mod_deflate.c>

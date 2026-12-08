@@ -1,0 +1,648 @@
+[
+  {
+    "slug": "bewaesserungsanlage-richtig-einstellen",
+    "title": "Bewässerung richtig einstellen: weniger raten, gezielter gießen",
+    "category": "Bewässerung",
+    "service": "/bewaesserung",
+    "image": "/assets/optimized/irrigation-project-3.webp",
+    "week": "2026-08-03",
+    "published": "2026-12-08",
+    "modified": "2026-12-08",
+    "intro": "Eine automatische Bewässerung spart erst dann Arbeit, wenn ihre Einstellungen zum Garten passen. Gleiche Laufzeiten für Rasen, Hecke und Stauden sind selten eine gute Ausgangslage. Mit einem systematischen Rundgang finden Sie heraus, wo Ihre Anlage nachjustiert werden sollte.",
+    "sections": [
+      {
+        "heading": "Zuerst die Flächen trennen",
+        "text": "Notieren Sie für jeden Bewässerungskreis, welche Pflanzen er versorgt. Eine sonnige Rasenfläche hat andere Anforderungen als ein schattiges Beet. Wenn beide an demselben Ventil hängen, lässt sich die Wassermenge nur eingeschränkt anpassen. Eine sinnvolle Zonierung ist deshalb wichtiger als ein besonders umfangreiches Steuergerät."
+      },
+      {
+        "heading": "Wasserverteilung sichtbar machen",
+        "text": "Stellen Sie mehrere gleichartige, standsichere Gefäße verteilt im Rasen auf und lassen Sie einen Kreis probeweise laufen. Vergleichen Sie die gesammelten Mengen. Große Unterschiede sprechen für Probleme bei Reichweite, Düsenwahl, Ausrichtung oder Druck. Mehr Laufzeit behebt eine ungleichmäßige Verteilung nicht: Die gut versorgten Stellen werden dann nur noch nasser."
+      },
+      {
+        "heading": "Den Boden statt nur die Oberfläche prüfen",
+        "text": "Kontrollieren Sie nach der Beregnung an mehreren Stellen, wie weit die Feuchtigkeit in den Boden gelangt. Pfützen oder ablaufendes Wasser zeigen, dass der Boden das Wasser nicht schnell genug aufnehmen kann. Kürzere Teilgaben mit Pausen können hier sinnvoll sein. Die passende Gesamtdauer hängt von Boden, Wetter und Pflanzen ab."
+      },
+      {
+        "heading": "Eine Änderung nach der anderen",
+        "text": "Verändern Sie zunächst nur einen Wert und beobachten Sie die Wirkung. Halten Sie Startzeit, Laufzeit und Wetter kurz fest. Nach Regen oder kühleren Tagen prüfen Sie erneut, ob die bisherige Einstellung noch nötig ist. So entsteht ein nachvollziehbarer Plan statt einer Sammlung zufälliger Programme."
+      }
+    ],
+    "checklist": [
+      "Kreise einzeln testen und dokumentieren",
+      "Nasse und trockene Stellen vergleichen",
+      "Düsen prüfen, bevor Laufzeiten erhöht werden"
+    ]
+  },
+  {
+    "slug": "welcher-regner-passt-zum-garten",
+    "title": "Welcher Regner passt? Sprühdüse, Rotationsdüse oder Getrieberegner",
+    "category": "Bewässerung",
+    "service": "/bewaesserung",
+    "image": "/assets/optimized/irrigation-hero.webp",
+    "week": "2026-08-10",
+    "published": "2026-12-08",
+    "modified": "2026-12-08",
+    "intro": "Ein Garten besteht selten nur aus einer großen rechteckigen Rasenfläche. Schmale Streifen, Beete und verwinkelte Ecken brauchen unterschiedliche Lösungen. Die Bauform eines Regners ist deshalb immer zusammen mit Reichweite, Wassermenge und Flächenform zu betrachten.",
+    "sections": [
+      {
+        "heading": "Versenkregner bezeichnet zunächst das Gehäuse",
+        "text": "Bei einem Versenkregner fährt der beregnende Teil während des Betriebs aus dem Boden. Ob darauf eine Sprühdüse, eine rotierende Düse oder ein anderer Kopf sitzt, entscheidet über die Wasserverteilung. Der Begriff allein sagt daher noch wenig darüber aus, welcher Regner für Ihre Fläche geeignet ist."
+      },
+      {
+        "heading": "Sprühdüsen für passende Teilflächen",
+        "text": "Sprühdüsen verteilen Wasser als festes Sprühbild. Je nach Ausführung lassen sich Winkel oder Reichweite anpassen; für bestimmte Streifen gibt es besondere Düsenformen. Entscheidend ist, dass die Düse zur Fläche passt und Wege oder Hauswände nicht dauerhaft mitbewässert werden. Die verfügbare Wassermenge muss für alle gleichzeitig laufenden Köpfe ausreichen."
+      },
+      {
+        "heading": "Rotationsdüsen und Getrieberegner",
+        "text": "Rotationsdüsen arbeiten mit mehreren wandernden Strahlen. Getrieberegner verteilen Wasser über einen schwenkenden Strahl und sind häufig für größere Flächen interessant. Welches System passt, hängt vom konkreten Modell und der Planung ab. Unterschiedliche Niederschlagsraten sollten nicht wahllos in einem Kreis kombiniert werden."
+      },
+      {
+        "heading": "Tropfbewässerung gehört ins Beet",
+        "text": "Für Hecken und viele Pflanzflächen ist ein abgestimmtes Tropfrohr oft sinnvoller als eine flächige Beregnung. Es bringt Wasser bodennah an die Pflanzen. Filterung, Druck und Leitungsführung müssen dazu passen. Rasenberegnung und Tropfbewässerung sollten als getrennte Aufgaben geplant werden."
+      }
+    ],
+    "checklist": [
+      "Flächenform und Maße aufnehmen",
+      "Reichweiten und Wasserbedarf der Düsen vergleichen",
+      "Rasen und Pflanzflächen getrennt planen"
+    ]
+  },
+  {
+    "slug": "hunter-rain-bird-bewaesserung-planen",
+    "title": "Hunter oder Rain Bird: Was eine gute Bewässerungsanlage ausmacht",
+    "category": "Bewässerung",
+    "service": "/bewaesserung",
+    "image": "/assets/optimized/irrigation-project-1.webp",
+    "week": "2026-08-17",
+    "published": "2026-12-08",
+    "modified": "2026-12-08",
+    "intro": "Hunter und Rain Bird bieten unterschiedliche Komponenten für automatische Gartenbewässerung. Für Ihren Garten ist jedoch zuerst die Auslegung entscheidend. Ein Markenname ersetzt weder die Messung der Wasserleistung noch einen sauberen Verlegeplan.",
+    "sections": [
+      {
+        "heading": "Mit dem Wasseranschluss anfangen",
+        "text": "Vor der Auswahl von Regnern werden die verfügbare Wassermenge und der Druck unter Betriebsbedingungen betrachtet. Ein hoher Druck bei geschlossenem Hahn sagt noch nicht, wie mehrere Regner gleichzeitig arbeiten. Brunnen, Trinkwasseranschluss und Zisterne bringen jeweils andere Voraussetzungen mit."
+      },
+      {
+        "heading": "Komponenten als System auswählen",
+        "text": "Ventile, Leitungen, Düsen und Steuerung müssen zusammenpassen. Dazu gehören die hydraulischen Anforderungen ebenso wie die elektrischen Anschlüsse. Nicht jede Erweiterung ist ohne Weiteres kompatibel. Bei einer bestehenden Anlage helfen Typenschilder, Fotos und eine Liste der verbauten Komponenten."
+      },
+      {
+        "heading": "Die Steuerung passend zum Alltag wählen",
+        "text": "Überlegen Sie, wer die Anlage bedienen soll. Eine übersichtliche lokale Steuerung kann ausreichend sein. Fernzugriff und wetterabhängige Funktionen können zusätzlichen Komfort bieten, benötigen aber geeignete Technik und eine passende Einrichtung. Welche Funktion verfügbar ist, hängt vom jeweiligen Gerät und Zubehör ab."
+      },
+      {
+        "heading": "Die Übergabe gehört zur Installation",
+        "text": "Lassen Sie sich zeigen, wie ein Kreis manuell gestartet, ein Programm pausiert und die saisonale Anpassung geändert wird. Ein Plan mit Ventilzuordnung erleichtert spätere Pflege und Reparaturen. Gute Planung macht die Anlage auch nach einigen Jahren noch verständlich."
+      }
+    ],
+    "checklist": [
+      "Wasserleistung unter Last prüfen",
+      "Modelle und Anschlüsse dokumentieren",
+      "Bedienung und Einwinterung bei der Übergabe klären"
+    ]
+  },
+  {
+    "slug": "smarte-bewaesserung-sensoren-autonome-steuerung",
+    "title": "Smarte Bewässerung: Was Sensoren und automatische Steuerungen leisten",
+    "category": "Bewässerung",
+    "service": "/bewaesserung",
+    "image": "/assets/optimized/irrigation-project-3.webp",
+    "week": "2026-08-24",
+    "published": "2026-12-08",
+    "modified": "2026-12-08",
+    "intro": "Eine smarte Bewässerung soll reagieren, wenn der Garten weniger oder mehr Wasser braucht. Doch App-Bedienung und bedarfsgerechte Automatik sind nicht dasselbe. Entscheidend ist, welche Informationen die Steuerung tatsächlich verarbeitet.",
+    "sections": [
+      {
+        "heading": "Zeitplan ist die Grundlage",
+        "text": "Auch eine vernetzte Steuerung braucht einen sinnvollen Ausgangsplan. Pflanzen, Boden und Regnertyp müssen richtig zugeordnet sein. Ist die Anlage hydraulisch falsch ausgelegt, kann eine App die trockenen Ecken nicht ausgleichen. Erst die Grundplanung, dann die Automatisierung."
+      },
+      {
+        "heading": "Regen- und Bodenfeuchtesensoren unterscheiden",
+        "text": "Ein Regensensor kann die Beregnung abhängig von seiner Ausführung und Einstellung unterbrechen. Ein Bodenfeuchtesensor misst an seinem Einbauort. Dieser Standort sollte repräsentativ sein: Direkt neben einem Tropfer oder in einer besonders schattigen Ecke kann die Messung den übrigen Garten schlecht abbilden."
+      },
+      {
+        "heading": "Wetterdaten sinnvoll nutzen",
+        "text": "Bestimmte Steuerungen berücksichtigen Wetterinformationen oder berechneten Wasserbedarf. Dafür müssen die Standortangaben und die Einstellungen der Zonen stimmen. Prüfen Sie beim ausgewählten System außerdem, welche Funktionen ohne Internetverbindung weiterarbeiten und wie sich die Anlage von Hand pausieren lässt."
+      },
+      {
+        "heading": "Automatisch heißt nicht unbeaufsichtigt",
+        "text": "Ein verstopfter Filter oder eine verdrehte Düse bleibt ein mechanisches Problem. Kontrollieren Sie während der Saison gelegentlich einen kompletten Durchlauf. Sinnvolle Automatik verringert Routinearbeit; der kurze Blick auf Pflanzen und Technik bleibt wertvoll."
+      }
+    ],
+    "checklist": [
+      "App-Fernzugriff und Sensorfunktionen getrennt vergleichen",
+      "Sensorstandort bewusst wählen",
+      "Manuelle Bedienung und Verhalten ohne Internet klären"
+    ]
+  },
+  {
+    "slug": "maehroboter-maehzeiten-schnitthoehe",
+    "title": "Mähroboter im Spätsommer: Mähzeiten und Schnitthöhe sinnvoll wählen",
+    "category": "Mähroboter",
+    "service": "/maehroboter",
+    "image": "/assets/optimized/irrigation-project-3.webp",
+    "week": "2026-08-31",
+    "published": "2026-12-08",
+    "modified": "2026-12-08",
+    "intro": "Ein Mähroboter soll den Rasen regelmäßig pflegen, ohne ihn unnötig zu belasten. Gerade bei wechselndem Spätsommerwetter lohnt sich ein Blick auf Zeitplan, Messer und Schnitthöhe. Dauerbetrieb ist kein Qualitätsmerkmal.",
+    "sections": [
+      {
+        "heading": "Am Wachstum orientieren",
+        "text": "Wächst der Rasen langsamer, kann sich der bisherige Zeitplan als zu umfangreich erweisen. Bleiben dagegen viele hohe Halme stehen, prüfen Sie zuerst Erreichbarkeit und Messerzustand. Die tatsächliche Arbeitsleistung hängt auch von Engstellen, Steigungen, Ladezeiten und der Aufteilung des Gartens ab."
+      },
+      {
+        "heading": "Trockenen Rasen nicht zusätzlich stressen",
+        "text": "Bei Hitze und Trockenheit sollte der Rasen nicht unnötig kurz gehalten werden. Passen Sie die Schnitthöhe schrittweise an und beobachten Sie das Ergebnis. Welche Werte Ihr Gerät unterstützt, entnehmen Sie seiner Bedienung. Ein Mähroboter ersetzt keine angepasste Bewässerung und Bodenpflege."
+      },
+      {
+        "heading": "Messer und Fahrwege kontrollieren",
+        "text": "Ausgefranste Blattspitzen können auf stumpfe Messer hinweisen. Schalten Sie das Gerät vor einer Kontrolle entsprechend der Anleitung aus und sichern Sie es gegen Starten. Prüfen Sie außerdem wiederkehrende Fahrspuren an schmalen Passagen. Gegebenenfalls müssen Zeitplan, Zufahrt oder Flächeneinteilung angepasst werden."
+      },
+      {
+        "heading": "Tiere und Gartennutzung berücksichtigen",
+        "text": "Planen Sie den Betrieb möglichst tagsüber und kontrollieren Sie die Fläche vor dem Start auf Tiere, Spielzeug und andere Hindernisse. Während Kinder oder Haustiere auf dem Rasen spielen, pausiert der Roboter. Bewässerung und Mähen sollten zeitlich so abgestimmt sein, dass der Mäher nicht unmittelbar über durchnässte Flächen fährt."
+      }
+    ],
+    "checklist": [
+      "Zeitplan nach Wachstum anpassen",
+      "Messer und Engstellen prüfen",
+      "Betrieb mit Gartenleben und Bewässerung abstimmen"
+    ]
+  },
+  {
+    "slug": "rollrasen-vorteile-nachteile",
+    "title": "Rollrasen oder Aussaat? Vorteile, Nachteile und die passende Entscheidung",
+    "category": "Rollrasen",
+    "service": "/rollrasen",
+    "image": "/assets/optimized/irrigation-project-3.webp",
+    "week": "2026-09-07",
+    "published": "2026-12-08",
+    "modified": "2026-12-08",
+    "intro": "Rollrasen liefert schnell eine geschlossene grüne Fläche. Eine Aussaat braucht mehr Geduld, eröffnet aber andere Möglichkeiten bei Kosten und Mischung. Welche Lösung sinnvoll ist, hängt davon ab, wie der Garten genutzt werden soll und wie gut die Anwuchspflege organisiert werden kann.",
+    "sections": [
+      {
+        "heading": "Der sichtbare Vorteil von Rollrasen",
+        "text": "Nach dem Verlegen wirkt die Fläche sofort deutlich fertiger. Das ist bei neu angelegten Gärten oder stark beschädigten Teilflächen attraktiv. Trotzdem ist die Grasnarbe zunächst nur aufgelegt: Erst mit der Verwurzelung entsteht eine belastbare Verbindung zum Boden. Sofort grün bedeutet nicht sofort voll nutzbar."
+      },
+      {
+        "heading": "Die Grenzen mit einplanen",
+        "text": "Rollrasen verlangt eine gute Vorbereitung und eine zügige Verarbeitung nach der Lieferung. Hinzu kommen Material- und Transportkosten. In der Anwuchsphase muss die Feuchtigkeit zuverlässig kontrolliert werden. Wer im Anschluss verreist oder keinen geeigneten Wasseranschluss hat, sollte den Termin entsprechend wählen."
+      },
+      {
+        "heading": "Wann Aussaat interessant ist",
+        "text": "Bei einer Aussaat lassen sich Mischungen gezielt nach Nutzung und Standort auswählen. Bis eine dichte und belastbare Fläche entsteht, braucht es allerdings Zeit und Pflege. Die keimende Saat darf nicht austrocknen; starke Niederschläge können ungeschützte Flächen beeinträchtigen. Eine gute Bodenvorbereitung ist auch hier unverzichtbar."
+      },
+      {
+        "heading": "Beide Lösungen brauchen denselben Unterbau",
+        "text": "Verdichteter Boden, schlechte Entwässerung und tiefer Schatten verschwinden nicht unter einer neuen Grasnarbe. Prüfen Sie deshalb zuerst die Ursachen einer schwachen Fläche. Erst danach lohnt sich die Entscheidung zwischen Rollrasen und Saat."
+      }
+    ],
+    "checklist": [
+      "Nutzungstermin realistisch planen",
+      "Boden und Wasserzugang prüfen",
+      "Pflege während der Anwuchsphase organisieren"
+    ]
+  },
+  {
+    "slug": "rollrasen-anwachsen-bewaessern",
+    "title": "Frisch verlegten Rollrasen bewässern: Woran Sie gutes Anwachsen erkennen",
+    "category": "Rollrasen",
+    "service": "/rollrasen",
+    "image": "/assets/optimized/irrigation-project-3.webp",
+    "week": "2026-09-14",
+    "published": "2026-12-08",
+    "modified": "2026-12-08",
+    "intro": "Die erste Zeit nach dem Verlegen entscheidet darüber, ob Rollrasen gleichmäßig anwächst. Es geht darum, die Grasnarbe und ihren Kontakt zum Boden ausreichend feucht zu halten. Ein starrer Minutenplan passt dafür nicht zu jedem Wetter und jedem Untergrund.",
+    "sections": [
+      {
+        "heading": "Bodenkontakt ist entscheidend",
+        "text": "Offene Fugen, Hohlstellen und unebene Übergänge erschweren das Anwachsen. Die Bahnen sollen dicht aneinanderliegen und gut mit dem vorbereiteten Boden verbunden sein. Kontrollieren Sie besonders Ränder und Anschlussstellen. Dort trocknet die Fläche oft schneller aus als in der Mitte."
+      },
+      {
+        "heading": "Feuchtigkeit direkt kontrollieren",
+        "text": "Prüfen Sie vorsichtig an einer geeigneten Randstelle, ob auch die Unterseite und der darunterliegende Boden feucht sind. Eine nasse Blattoberfläche allein genügt nicht. Gleichzeitig soll die Fläche nicht dauerhaft im Wasser stehen. Passen Sie die Bewässerung an Wärme, Wind, Regen und die Wasseraufnahme des Bodens an."
+      },
+      {
+        "heading": "Belastung und ersten Schnitt abstimmen",
+        "text": "Halten Sie unnötigen Verkehr von der frischen Fläche fern. Wann der erste Schnitt passt, hängt von Wachstum und Verwurzelung ab. Verwenden Sie scharfe Messer und vermeiden Sie, den Rasen auf einmal stark zu kürzen. Ein Mähroboter sollte erst starten, wenn die Fläche dafür ausreichend stabil ist."
+      },
+      {
+        "heading": "Nach dem Anwachsen umstellen",
+        "text": "Die intensive Anfangspflege ist kein Dauerprogramm. Sobald der Rasen verwurzelt ist, wird die Bewässerung schrittweise an den etablierten Bestand angepasst. Bleiben einzelne Stellen schwach, untersuchen Sie dort Boden, Verteilung und Standortbedingungen, statt pauschal die ganze Fläche stärker zu bewässern."
+      }
+    ],
+    "checklist": [
+      "Randbereiche und Fugen beobachten",
+      "Feuchte unter der Grasnarbe prüfen",
+      "Pflege nach der Verwurzelung anpassen"
+    ]
+  },
+  {
+    "slug": "hecke-pflegen-schnitt-planen",
+    "title": "Hecke pflegen: Was vor einem Schnitt geklärt sein sollte",
+    "category": "Heckenschnitt",
+    "service": "/kontakt",
+    "image": "/assets/optimized/irrigation-project-3.webp",
+    "week": "2026-09-21",
+    "published": "2026-12-08",
+    "modified": "2026-12-08",
+    "intro": "Eine gepflegte Hecke braucht nicht bei jedem Schnitt dieselbe Behandlung. Ein leichter Formschnitt und ein starker Rückschnitt unterscheiden sich deutlich. Vor der Terminplanung zählen Pflanzenart, Zustand, gewünschte Höhe und die Situation im Bestand.",
+    "sections": [
+      {
+        "heading": "Das Ziel zuerst festlegen",
+        "text": "Soll nur der frische Zuwachs korrigiert werden oder ist die Hecke insgesamt zu breit geworden? Ein Foto von vorn und von der Seite hilft, das Vorhaben zu beschreiben. Bei stark vernachlässigten Beständen ist zu prüfen, ob eine schrittweise Korrektur besser passt als ein großer Eingriff."
+      },
+      {
+        "heading": "Nicht jede Pflanze treibt gleich wieder aus",
+        "text": "Wie gut eine Hecke einen Rückschnitt verträgt, hängt von ihrer Art und ihrem Zustand ab. Ein Schnitt tief ins alte Holz lässt sich daher nicht pauschal empfehlen. Wenn die Pflanzenart unklar ist, sollte sie vor der Ausführung bestimmt werden. Auch geschädigte oder vertrocknete Bereiche verdienen eine eigene Einschätzung."
+      },
+      {
+        "heading": "Licht und Zugänglichkeit mitdenken",
+        "text": "Eine unten stark beschattete Hecke kann im unteren Bereich lückig werden. Die geeignete Form sollte deshalb die Lichtverteilung berücksichtigen. Klären Sie außerdem, ob beide Seiten erreichbar sind und wie Schnittgut herausgebracht wird. An Grundstücksgrenzen gehört die Abstimmung mit der Nachbarschaft zur Vorbereitung."
+      },
+      {
+        "heading": "Den Termin nicht nur nach dem Kalender wählen",
+        "text": "Vor dem Schnitt müssen die geltenden Vorgaben und mögliche Tierquartiere berücksichtigt werden. Wetter und Pflanzenzustand spielen ebenfalls eine Rolle. Aufgeheizte, stark gestresste Pflanzen sind kein guter Ausgangspunkt für einen kräftigen Eingriff. Für eine Anfrage reichen zunächst Pflanzenart, Länge, Höhe und Fotos."
+      }
+    ],
+    "checklist": [
+      "Formschnitt oder stärkeren Eingriff benennen",
+      "Pflanzenart und Erreichbarkeit klären",
+      "Tierquartiere und örtliche Vorgaben vorab prüfen"
+    ]
+  },
+  {
+    "slug": "bewaesserung-herbst-saisonal-anpassen",
+    "title": "Bewässerung im Herbst: Sommerprogramme rechtzeitig zurücknehmen",
+    "category": "Bewässerung",
+    "service": "/bewaesserung",
+    "image": "/assets/optimized/irrigation-project-3.webp",
+    "week": "2026-09-28",
+    "published": "2026-12-08",
+    "modified": "2026-12-08",
+    "intro": "Wenn die Nächte kühler werden und der Rasen langsamer wächst, passt ein Sommerprogramm häufig nicht mehr. Die Anlage einfach unverändert weiterlaufen zu lassen, kann unnötig Wasser verbrauchen und den Boden zu lange nass halten.",
+    "sections": [
+      {
+        "heading": "Jede Zone einzeln betrachten",
+        "text": "Ein sonniger Rasen, eine frisch gesetzte Hecke und ein geschütztes Beet reagieren unterschiedlich. Prüfen Sie zuerst, welche Bereiche tatsächlich noch Wasser benötigen. Neupflanzungen können auch bei kühlem Wetter Pflege brauchen, während eingewachsene Flächen mit den Niederschlägen auskommen."
+      },
+      {
+        "heading": "Saisonale Anpassung bewusst verwenden",
+        "text": "Bei geeigneten Steuergeräten lässt sich die Laufzeit über einen saisonalen Prozentwert anpassen. Das ist hilfreich, wenn die grundlegende Verteilung bereits stimmt. Kontrollieren Sie nach einer Änderung, welche tatsächlichen Laufzeiten daraus entstehen. Modell und Programmierung entscheiden darüber, auf welche Kreise die Einstellung wirkt."
+      },
+      {
+        "heading": "Regen nicht doppelt ausgleichen",
+        "text": "Beobachten Sie nach Niederschlägen die Bodenfeuchte. Eine kurze Regenschauer-Anzeige sagt noch nicht, ob der Wurzelbereich ausreichend versorgt wurde. Umgekehrt braucht bereits feuchter Boden keine zusätzliche Routineberegnung. Prüfen Sie auch, ob ein vorhandener Regensensor korrekt reagiert."
+      },
+      {
+        "heading": "Einwinterung frühzeitig vorbereiten",
+        "text": "Notieren Sie Auffälligkeiten, bevor die Anlage außer Betrieb geht. Dazu gehören nicht vollständig ausfahrende Regner, undichte Anschlüsse und ungleichmäßige Bereiche. Stimmen Sie die Frostvorbereitung ab, solange die Komponenten noch gut erreichbar sind und die Anlage kontrolliert getestet werden kann."
+      }
+    ],
+    "checklist": [
+      "Bodenfeuchte je Zone prüfen",
+      "Tatsächliche Laufzeiten nach Änderungen kontrollieren",
+      "Auffälligkeiten für Wartung und Winterpause notieren"
+    ]
+  },
+  {
+    "slug": "baumschnitt-richtig-planen",
+    "title": "Baumschnitt planen: Warum weniger manchmal mehr ist",
+    "category": "Baumarbeiten",
+    "service": "/baumarbeiten",
+    "image": "/assets/baumarbeiten/baumarbeiten-3.webp",
+    "week": "2026-10-05",
+    "published": "2026-12-08",
+    "modified": "2026-12-08",
+    "intro": "Ein Baum lässt sich nicht wie ein Möbelstück auf Wunschmaß bringen. Jeder Schnitt verändert seine Krone und hinterlässt eine Wunde. Eine sinnvolle Pflege beginnt deshalb mit der Frage, welches konkrete Problem gelöst werden soll.",
+    "sections": [
+      {
+        "heading": "Pflegeziel statt Pauschalkürzung",
+        "text": "Beschreiben Sie, was stört: Reiben Äste aneinander, wächst ein Ast zu nah ans Gebäude oder hängen trockene Teile über einem Weg? Solche Angaben sind hilfreicher als die Forderung, die Krone einfach um die Hälfte zu reduzieren. Je genauer das Ziel, desto gezielter lässt sich eine Maßnahme beurteilen."
+      },
+      {
+        "heading": "Baumart und Zustand berücksichtigen",
+        "text": "Bäume unterscheiden sich in Wachstum, Reaktion auf Schnitt und Anfälligkeit für Schäden. Alter, Standort und frühere Eingriffe spielen ebenfalls mit hinein. Eine stark beschnittene Krone kann später viel Nachpflege benötigen. Deshalb sollte ein Eingriff nicht größer werden, als es das fachliche Ziel erfordert."
+      },
+      {
+        "heading": "Arbeitsraum rechtzeitig klären",
+        "text": "Äste über Dächern, Zäunen oder Nachbarflächen lassen sich nicht beliebig fallen lassen. Fotos der Umgebung helfen, den Aufwand einzuschätzen. Für Arbeiten in der Höhe und größere Äste gehört die passende Ausrüstung mit geschultem Personal zur Planung. Eigenversuche von einer Leiter sind dafür keine geeignete Lösung."
+      },
+      {
+        "heading": "Termin und Voraussetzungen abstimmen",
+        "text": "Der geeignete Zeitpunkt hängt von Baumart, Maßnahme, Zustand und den geltenden Schutzvorgaben ab. Vor der Ausführung müssen mögliche Quartiere und erforderliche Freigaben geklärt sein. Ein Angebot sollte beschreiben, welche Bereiche bearbeitet werden und was mit dem Schnittgut geschieht."
+      }
+    ],
+    "checklist": [
+      "Konkretes Pflegeziel beschreiben",
+      "Baum und Umgebung fotografieren",
+      "Schnittumfang und Entsorgung im Angebot klären"
+    ]
+  },
+  {
+    "slug": "totholz-im-baum-erkennen",
+    "title": "Totholz im Baum: Wann eine genauere Einschätzung sinnvoll ist",
+    "category": "Baumarbeiten",
+    "service": "/baumarbeiten",
+    "image": "/assets/baumarbeiten/baumarbeiten-3.webp",
+    "week": "2026-10-12",
+    "published": "2026-12-08",
+    "modified": "2026-12-08",
+    "intro": "Abgestorbene Äste können zur natürlichen Entwicklung eines Baumes gehören. Über Wegen, Stellplätzen oder Sitzbereichen verdienen sie besondere Aufmerksamkeit. Nicht jeder trockene Ast bedeutet, dass der ganze Baum gefällt werden muss.",
+    "sections": [
+      {
+        "heading": "Beobachten ohne Ferndiagnose",
+        "text": "Ein Ast ohne Laub kann auffallen, doch die Ursache ist aus der Entfernung nicht immer eindeutig. Fotografieren Sie die gesamte Krone und die fragliche Stelle aus sicherem Abstand. Wichtig sind auch Veränderungen: Sind nach einem Sturm neue Risse sichtbar oder hängt ein abgebrochener Ast in der Krone?"
+      },
+      {
+        "heading": "Die Umgebung macht einen Unterschied",
+        "text": "Über einer wenig genutzten Fläche ist die Situation anders als über dem Hauseingang. Beschreiben Sie bei Ihrer Anfrage, welche Bereiche unter dem Baum genutzt werden. Das hilft bei der Priorisierung und bei der Planung einer möglichen Absperrung während der Arbeiten."
+      },
+      {
+        "heading": "Pflege und Fällung auseinanderhalten",
+        "text": "Bei einem ansonsten erhaltenswerten Baum kann eine gezielte Entfernung abgestorbener Äste ausreichen. Ob zusätzlich weitere Maßnahmen nötig sind, lässt sich erst nach einer fachlichen Einschätzung sagen. Ein einzelnes Foto ersetzt keine umfassende Beurteilung des Baumzustands."
+      },
+      {
+        "heading": "Bei auffälligen Schäden Abstand halten",
+        "text": "Gehen Sie nicht unter lose hängende Äste, um sie selbst herunterzuziehen. Halten Sie den betroffenen Bereich frei und lassen Sie die Situation beurteilen. Bei einer unmittelbar drohenden Gefahr ist die zuständige Gefahrenabwehr der richtige Ansprechpartner. Eine reguläre Projektanfrage ist kein Notruf."
+      }
+    ],
+    "checklist": [
+      "Gesamtbaum und betroffenen Bereich dokumentieren",
+      "Nutzung unter der Krone beschreiben",
+      "Lose oder gebrochene Äste nicht selbst lösen"
+    ]
+  },
+  {
+    "slug": "bewaesserungsanlage-winterfest-machen",
+    "title": "Bewässerungsanlage winterfest machen: Mehr als den Wasserhahn schließen",
+    "category": "Bewässerung",
+    "service": "/wartung",
+    "image": "/assets/optimized/irrigation-project-1.webp",
+    "week": "2026-10-19",
+    "published": "2026-12-08",
+    "modified": "2026-12-08",
+    "intro": "Frost kann Wasser in Leitungen und Bauteilen zum Problem machen. Das Abschalten des Steuergeräts entfernt dieses Wasser nicht. Eine fachgerechte Einwinterung richtet sich nach dem Aufbau der Anlage und den Vorgaben der verbauten Komponenten.",
+    "sections": [
+      {
+        "heading": "Alle wasserführenden Teile erfassen",
+        "text": "Neben den Leitungen gehören Ventile, Filter, Pumpen, oberirdische Anschlüsse und weitere Einbauten zur Bestandsaufnahme. Wo Wasser zurückbleiben kann, hängt von Gefälle, Leitungsführung und Entleerungsmöglichkeiten ab. Ein vorhandener Verlegeplan spart bei dieser Prüfung Zeit."
+      },
+      {
+        "heading": "Entleerungsverfahren passend zur Anlage wählen",
+        "text": "Manche Systeme besitzen definierte Entleerungspunkte; andere benötigen ein anderes Vorgehen. Druckluft ist kein universeller Handgriff für jede Anlage. Bauteile können bei unsachgemäßer Anwendung beschädigt werden. Lassen Sie Verfahren und Einstellungen von Fachpersonal auf die konkrete Anlage abstimmen, statt einen beliebigen Kompressor anzuschließen."
+      },
+      {
+        "heading": "Steuerung und Zubehör mit berücksichtigen",
+        "text": "Dokumentieren Sie Programme und Ventilzuordnung vor der Winterpause. Klären Sie anhand der Geräteanleitung, wie Steuergerät und Sensoren überwintern. Für Pumpen und empfindliche Einbauten können eigene Schritte nötig sein. Eine winterfeste Leitung bedeutet nicht automatisch, dass jedes Zubehör geschützt ist."
+      },
+      {
+        "heading": "Den nächsten Start vorbereiten",
+        "text": "Halten Sie fest, welche Absperrungen geschlossen und welche Bauteile ausgebaut wurden. Diese Dokumentation hilft im Frühjahr. Bekannte Leckstellen oder verschmutzte Filter gehören auf die Wartungsliste, damit sie vor dem nächsten Dauerbetrieb behoben werden."
+      }
+    ],
+    "checklist": [
+      "Leitungen und Zubehör vollständig erfassen",
+      "Entleerung auf die Anlage abstimmen lassen",
+      "Winterzustand und Auffälligkeiten dokumentieren"
+    ]
+  },
+  {
+    "slug": "maehroboter-winter-einlagern",
+    "title": "Mähroboter im Winter einlagern: Reinigung, Akku und Ladestation",
+    "category": "Mähroboter",
+    "service": "/maehroboter",
+    "image": "/assets/optimized/irrigation-project-3.webp",
+    "week": "2026-10-26",
+    "published": "2026-12-08",
+    "modified": "2026-12-08",
+    "intro": "Wenn das Rasenwachstum deutlich nachlässt, beginnt für den Mähroboter die Winterpause. Ein ungereinigtes Gerät monatelang in die Ecke zu stellen, ist keine gute Vorbereitung. Mit einem geordneten Abschluss erleichtern Sie den Saisonstart.",
+    "sections": [
+      {
+        "heading": "Sicher ausschalten und schonend reinigen",
+        "text": "Beenden Sie den Betrieb nach der Anleitung Ihres Modells und sichern Sie das Gerät gegen unbeabsichtigtes Starten. Entfernen Sie Grasreste und Schmutz schonend. Ob und wie Wasser verwendet werden darf, ist geräteabhängig. Hochdruckreiniger und wahlloses Abspritzen sind keine allgemeine Reinigungsmethode."
+      },
+      {
+        "heading": "Akkuvorgaben des Modells beachten",
+        "text": "Der erforderliche Ladezustand und mögliche Kontroll- oder Nachladeintervalle unterscheiden sich je nach Gerät. Übernehmen Sie deshalb keine pauschale Prozentempfehlung aus einem anderen Modell. Prüfen Sie die Anleitung und notieren Sie gegebenenfalls einen Kontrolltermin während der Lagerung."
+      },
+      {
+        "heading": "Trocken und geschützt aufbewahren",
+        "text": "Wählen Sie einen trockenen Lagerplatz innerhalb der vom Hersteller erlaubten Temperaturen. Das Gerät muss stabil stehen oder an einer dafür vorgesehenen Halterung hängen. Feuchte Gartenhütten oder Räume mit starken Temperaturschwankungen sind vor der Einlagerung kritisch zu prüfen."
+      },
+      {
+        "heading": "Station und Leitungsenden nicht vergessen",
+        "text": "Ob die Ladestation, das Netzteil oder weiteres Zubehör draußen bleiben darf, hängt vom System ab. Fotografieren und beschriften Sie Anschlüsse vor dem Abbau. Leitungsenden werden entsprechend den Herstellervorgaben geschützt. Prüfen Sie außerdem Messer, Räder und Gehäuse auf Schäden, die vor dem Frühjahr behoben werden sollten."
+      }
+    ],
+    "checklist": [
+      "Modellanleitung für Reinigung und Akku bereitlegen",
+      "Anschlüsse vor dem Abbau fotografieren",
+      "Trockenen und geeigneten Lagerplatz wählen"
+    ]
+  },
+  {
+    "slug": "garten-winterfest-checkliste",
+    "title": "Den Garten winterfest machen: Eine Checkliste ohne unnötiges Aufräumen",
+    "category": "Gartenpflege",
+    "service": "/wartung",
+    "image": "/assets/optimized/irrigation-project-3.webp",
+    "week": "2026-11-02",
+    "published": "2026-12-08",
+    "modified": "2026-12-08",
+    "intro": "Ein winterfester Garten muss nicht kahl und leer aussehen. Wichtig sind geschützte Technik, sichere Wege und Pflanzen, die passend zu ihrem Standort versorgt werden. Gehen Sie den Garten Bereich für Bereich durch, statt alles an einem Wochenende radikal zurückzuschneiden.",
+    "sections": [
+      {
+        "heading": "Mit Wasser und Technik anfangen",
+        "text": "Prüfen Sie Außenanschlüsse, Schläuche, Pumpen und Bewässerungstechnik auf notwendige Frostvorbereitung. Leeren oder sichern Sie Bauteile entsprechend ihrer Konstruktion. Gartengeräte werden gereinigt und nach ihrer Anleitung gelagert. Notieren Sie Schäden, damit sie nicht erst im Frühjahr auffallen."
+      },
+      {
+        "heading": "Kübel und empfindliche Pflanzen gezielt schützen",
+        "text": "Entscheidend sind Pflanzenart, Topfmaterial, Standort und Wasserabzug. Ein Topf sollte nicht unbemerkt im Wasser stehen. Welche Pflanzen einen geschützten oder frostfreien Platz brauchen, ist unterschiedlich. Eine pauschale Verpackung sämtlicher Pflanzen kann eher stören als helfen."
+      },
+      {
+        "heading": "Wege frei, Rückzugsräume erhalten",
+        "text": "Nasses Laub auf Treppen und glatten Wegen sollte regelmäßig entfernt werden. In geeigneten Beeten können Laub und abgestorbene Pflanzenteile dagegen Schutz bieten. Kontrollieren Sie vor dem Umsetzen von Laubhaufen, ob Tiere darin sitzen. Aufräumen und Rücksicht auf Gartenbewohner passen zusammen."
+      },
+      {
+        "heading": "Eine kleine Winterrunde einplanen",
+        "text": "Auch in der Ruhezeit lohnt sich gelegentlich ein Rundgang. Prüfen Sie nach Wind, ob Schutzmaterial verrutscht ist, Abläufe frei sind oder Äste auffallen. Vermeiden Sie Arbeiten auf sehr nassem oder gefrorenem Rasen. Viele größere Maßnahmen lassen sich jetzt in Ruhe für das nächste Jahr vorbereiten."
+      }
+    ],
+    "checklist": [
+      "Wassertechnik frostsicher vorbereiten",
+      "Wege und Abläufe freihalten",
+      "Pflanzenschutz nach tatsächlichem Bedarf wählen"
+    ]
+  },
+  {
+    "slug": "laub-rasen-herbst-winter",
+    "title": "Laub auf dem Rasen: Was weg sollte und was bleiben darf",
+    "category": "Gartenpflege",
+    "service": "/rollrasen",
+    "image": "/assets/optimized/irrigation-project-3.webp",
+    "week": "2026-11-09",
+    "published": "2026-12-08",
+    "modified": "2026-12-08",
+    "intro": "Im Herbst fällt das Laub nicht auf einmal. Während Beete von einer passenden Laubschicht profitieren können, braucht der Rasen weiterhin Luft und Licht. Der sinnvollste Umgang hängt deshalb davon ab, wo die Blätter liegen.",
+    "sections": [
+      {
+        "heading": "Dichte Laubdecken vom Rasen entfernen",
+        "text": "Eine geschlossene, nasse Schicht kann den Rasen lange beschatten und feucht halten. Entfernen Sie größere Mengen regelmäßig und möglichst schonend. Bei durchnässtem Boden sollten Sie unnötige Belastung vermeiden. Ein leichter Laubrechen kann für kleinere Flächen ausreichen."
+      },
+      {
+        "heading": "Nicht jede Stelle gleich behandeln",
+        "text": "In einem passenden Beet können Blätter als lockere Abdeckung nützlich sein. Empfindliche Pflanzen, kleine Stauden und Bereiche mit Fäulnisproblemen brauchen jedoch Aufmerksamkeit. Verteilen Sie Laub bewusst, statt es überall in dicken Haufen abzuladen. Halten Sie Entwässerungen und Lüftungsöffnungen frei."
+      },
+      {
+        "heading": "Mähroboter ist kein Laubsauger",
+        "text": "Eine dicke Laubschicht erschwert dem Gerät die Arbeit und verdeckt Hindernisse. Lassen Sie den Roboter nicht einfach länger fahren, um das Problem auszugleichen. Räumen Sie die Fläche vor dem Mähen auf und prüfen Sie, ob der Rasen überhaupt noch einen Schnitt benötigt."
+      },
+      {
+        "heading": "Laubkreislauf im Garten nutzen",
+        "text": "Geeignetes, gesundes Laub kann je nach Garten in die Kompostierung oder als gezielt platzierter Rückzugsbereich eingehen. Bei auffällig krankem Pflanzenmaterial ist eine andere Behandlung zu prüfen. Wichtig bleibt, dass Wege sicher, Rasenflächen frei und ausgewählte Naturbereiche möglichst ungestört bleiben."
+      }
+    ],
+    "checklist": [
+      "Rasen von geschlossenen Laubdecken befreien",
+      "Abläufe und Wege kontrollieren",
+      "Laubhaufen vor dem Versetzen auf Tiere prüfen"
+    ]
+  },
+  {
+    "slug": "baumarbeiten-winter-vorbereitung",
+    "title": "Baumarbeiten im Winter vorbereiten: Diese Angaben helfen beim Angebot",
+    "category": "Baumarbeiten",
+    "service": "/baumarbeiten",
+    "image": "/assets/baumarbeiten/baumarbeiten-3.webp",
+    "week": "2026-11-16",
+    "published": "2026-12-08",
+    "modified": "2026-12-08",
+    "intro": "In der laubarmen Zeit wird der Aufbau vieler Baumkronen besser sichtbar. Das erleichtert die Beschreibung eines Vorhabens, ist aber keine automatische Freigabe für jeden Schnitt oder jede Fällung. Gute Vorbereitung macht ein Angebot nachvollziehbarer.",
+    "sections": [
+      {
+        "heading": "Baum und Ziel beschreiben",
+        "text": "Nennen Sie die Baumart, soweit bekannt, die ungefähre Höhe und den gewünschten Anlass. Geht es um Totholz, einen einzelnen Ast oder die Prüfung einer Fällung? Fotos sollten den gesamten Baum, den Stammfuß und die Umgebung zeigen. Betreten Sie dafür keine gefährdeten Bereiche."
+      },
+      {
+        "heading": "Zugang und Arbeitsraum angeben",
+        "text": "Ein freier Baum auf einer großen Fläche ist anders zu bearbeiten als ein Baum zwischen Dach, Zaun und Schuppen. Wichtig sind Torbreite, Durchgänge, Treppen und mögliche Stellflächen. Teilen Sie mit, ob Nachbarflächen betroffen sein könnten oder der Zugang vorher abgestimmt werden muss."
+      },
+      {
+        "heading": "Holz und Schnittgut mitplanen",
+        "text": "Soll Stammholz auf dem Grundstück bleiben oder alles abgefahren werden? Wo darf Material vorübergehend liegen? Diese Fragen beeinflussen Aufwand und Ablauf. Eine saubere Beschreibung verhindert, dass Angebot und Erwartung auseinandergehen."
+      },
+      {
+        "heading": "Voraussetzungen vor der Terminbestätigung klären",
+        "text": "Schutzstatus, mögliche Genehmigungen und Tierquartiere müssen vor der Ausführung berücksichtigt werden. Auch im Winter ist der Zustand des Baumes entscheidend. Der konkrete Arbeitsumfang und ein geeigneter Termin werden daher erst nach Prüfung der Ausgangslage abgestimmt."
+      }
+    ],
+    "checklist": [
+      "Gesamtansicht und Zugangsweg fotografieren",
+      "Gewünschte Maßnahme klar benennen",
+      "Abtransport und notwendige Freigaben abstimmen"
+    ]
+  },
+  {
+    "slug": "maehroboter-ohne-begrenzungskabel",
+    "title": "Mähroboter ohne Begrenzungskabel: Passt das zu Ihrem Grundstück?",
+    "category": "Mähroboter",
+    "service": "/maehroboter",
+    "image": "/assets/optimized/irrigation-project-3.webp",
+    "week": "2026-11-23",
+    "published": "2026-12-08",
+    "modified": "2026-12-08",
+    "intro": "Ein Mähroboter ohne verlegten Begrenzungsdraht klingt besonders einfach. Ob er im Alltag gut funktioniert, hängt jedoch vom Navigationssystem und vom Grundstück ab. Gerade im Winter lässt sich eine Neuplanung in Ruhe vorbereiten.",
+    "sections": [
+      {
+        "heading": "Navigation ist nicht bei jedem Gerät gleich",
+        "text": "Je nach Modell kommen Satellitensignale, Kameras, weitere Sensoren oder Kombinationen zum Einsatz. Manche Systeme benötigen zusätzliche Referenztechnik. Welche Bedingungen erfüllt sein müssen, ist deshalb anhand des konkreten Geräts zu prüfen. Der Begriff kabellos beschreibt allein noch nicht die Eignung für Ihren Garten."
+      },
+      {
+        "heading": "Problemstellen auf dem Plan markieren",
+        "text": "Hohe Gebäude, dichte Baumkronen, schmale Durchgänge und voneinander getrennte Rasenbereiche können die Planung beeinflussen. Notieren Sie zudem Gefälle, Wasserflächen und offene Grenzen. Fotos und ein einfacher Grundriss helfen, die Anforderungen vor einem Kauf zu besprechen."
+      },
+      {
+        "heading": "Ladestation und Zonen mitdenken",
+        "text": "Der Standort der Ladestation muss erreichbar sein und zu den Anforderungen des Systems passen. Eine Steckdose irgendwo im Garten genügt dafür nicht immer. Klären Sie auch, ob und wie Nebenflächen angefahren werden und welche Bereiche nur nach manuellem Umsetzen gemäht werden können."
+      },
+      {
+        "heading": "Komfort gegen Aufwand abwägen",
+        "text": "Digitale Grenzen können Änderungen erleichtern, benötigen aber eine sorgfältige Einrichtung. Bei manchen Gärten bleibt eine drahtgebundene Lösung sinnvoll. Vergleichen Sie nicht nur den Kaufpreis, sondern auch Installation, Wartung, Bedienung und die tatsächliche Abdeckung Ihrer Rasenflächen."
+      }
+    ],
+    "checklist": [
+      "Grundstück mit Engstellen skizzieren",
+      "Anforderungen des konkreten Navigationssystems prüfen",
+      "Station, Nebenflächen und laufende Pflege einplanen"
+    ]
+  },
+  {
+    "slug": "bewaesserung-im-winter-planen",
+    "title": "Bewässerung für das nächste Frühjahr planen: Jetzt die Grundlagen klären",
+    "category": "Bewässerung",
+    "service": "/bewaesserung",
+    "image": "/assets/optimized/irrigation-project-1.webp",
+    "week": "2026-11-30",
+    "published": "2026-12-08",
+    "modified": "2026-12-08",
+    "intro": "Eine neue Bewässerung beginnt nicht mit dem Kauf eines Steuergeräts. Die Wintermonate eignen sich dazu, Ziele, Flächen und technische Voraussetzungen zusammenzustellen. So lassen sich Entscheidungen vor dem ersten warmen Wochenende treffen.",
+    "sections": [
+      {
+        "heading": "Den Garten in Nutzungsbereiche gliedern",
+        "text": "Zeichnen Sie Rasen, Beete, Hecken, Wege und geplante Änderungen ein. Markieren Sie sonnige und schattige Zonen. Auch Bereiche, die trocken bleiben sollen, gehören auf den Plan. Bei einer späteren Umgestaltung lassen sich so unnötige Leitungswege vermeiden."
+      },
+      {
+        "heading": "Wasserquelle und Infrastruktur erfassen",
+        "text": "Notieren Sie, ob Wasser aus einem Anschluss, Brunnen oder einer Zisterne kommen soll. Vor der endgültigen Auslegung müssen die verfügbaren Werte fachgerecht geprüft werden. Denken Sie zudem an Strom, Leitungswege, Ventilstandorte und die Erreichbarkeit für Wartung."
+      },
+      {
+        "heading": "Automatik nach Nutzen auswählen",
+        "text": "Möchten Sie lediglich feste Programme oder zusätzlich Sensoren und Fernzugriff? Überlegen Sie, wer die Anlage bedient und wie der Garten während des Urlaubs betreut wird. Mehr Funktionen sind nur hilfreich, wenn sie zu den Gegebenheiten passen und verständlich eingerichtet werden."
+      },
+      {
+        "heading": "Angebote anhand des Umfangs vergleichen",
+        "text": "Ein vollständiges Angebot sollte erkennen lassen, welche Flächen versorgt werden, welche Arbeiten enthalten sind und wie die Anlage übergeben wird. Fragen Sie auch nach Dokumentation, Einweisung und Frostvorbereitung. Ein niedriger Gerätepreis allein sagt wenig über die fertige Lösung aus."
+      }
+    ],
+    "checklist": [
+      "Flächenplan mit geplanten Änderungen erstellen",
+      "Wasserquelle und Leitungswege dokumentieren",
+      "Einweisung und Wartung im Angebot berücksichtigen"
+    ]
+  },
+  {
+    "slug": "garten-im-dezember-wintercheck",
+    "title": "Garten im Dezember: Der kurze Wintercheck für Rasen, Bäume und Technik",
+    "category": "Gartenpflege",
+    "service": "/wartung",
+    "image": "/assets/optimized/irrigation-project-3.webp",
+    "week": "2026-12-07",
+    "published": "2026-12-08",
+    "modified": "2026-12-08",
+    "intro": "Im Dezember darf der Garten zur Ruhe kommen. Ein kurzer Kontrollgang hilft trotzdem, kleine Probleme früh zu entdecken. Im Mittelpunkt stehen jetzt der Schutz vor Frost und Staunässe sowie die Vorbereitung der nächsten Saison.",
+    "sections": [
+      {
+        "heading": "Frostschutz und Wasserwege kontrollieren",
+        "text": "Prüfen Sie, ob die vorgesehenen Maßnahmen an Bewässerung und Außenanschlüssen abgeschlossen sind. Halten Sie Abläufe frei und sehen Sie nach, ob sich Wasser an empfindlichen Stellen sammelt. Nach starkem Wind können Schutzabdeckungen verrutschen und müssen gegebenenfalls angepasst werden."
+      },
+      {
+        "heading": "Den Rasen möglichst schonen",
+        "text": "Gefrorene oder stark durchnässte Flächen sollten nicht unnötig belastet werden. Räumen Sie größere Laubansammlungen schonend ab, wenn der Zustand der Fläche es erlaubt. Ein ruhender Rasen braucht keinen routinemäßig weiterlaufenden Mähroboter. Der nächste Schnitt richtet sich nach tatsächlichem Wachstum und Bedingungen."
+      },
+      {
+        "heading": "Bäume aus sicherer Entfernung ansehen",
+        "text": "Achten Sie nach Wind auf neu gebrochene oder lose hängende Äste. Halten Sie gefährdete Bereiche frei und lassen Sie Auffälligkeiten beurteilen. Planen Sie größere Schnittarbeiten nicht allein deshalb ein, weil gerade Winter ist: Baumart, Zustand und Schutzvorgaben bleiben entscheidend."
+      },
+      {
+        "heading": "Geräte und Wünsche für das Frühjahr notieren",
+        "text": "Kontrollieren Sie den Lagerplatz des Mähroboters und halten Sie die modellspezifischen Akkuvorgaben ein. Sammeln Sie außerdem die Beobachtungen des Jahres: trockene Rasenecken, schlecht erreichbare Flächen oder eine unpraktische Steuerung. Diese Liste ist ein guter Ausgangspunkt für Verbesserungen an Bewässerung und Gartenpflege."
+      }
+    ],
+    "checklist": [
+      "Frostvorbereitung und Abläufe prüfen",
+      "Rasen bei Frost und Nässe schonen",
+      "Auffälligkeiten und Frühjahrswünsche festhalten"
+    ]
+  }
+]
