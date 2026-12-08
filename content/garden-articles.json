@@ -4,7 +4,7 @@
     "title": "Bewässerung richtig einstellen: weniger raten, gezielter gießen",
     "category": "Bewässerung",
     "service": "/bewaesserung",
-    "image": "/assets/optimized/irrigation-project-3.webp",
+    "image": "/assets/gartenwissen-ai/bewaesserungsanlage-richtig-einstellen.webp",
     "week": "2026-08-03",
     "published": "2026-12-08",
     "modified": "2026-12-08",
@@ -31,14 +31,16 @@
       "Kreise einzeln testen und dokumentieren",
       "Nasse und trockene Stellen vergleichen",
       "Düsen prüfen, bevor Laufzeiten erhöht werden"
-    ]
+    ],
+    "imageGenerated": true,
+    "imageAlt": "Rasensprenger und Messbecher zur Kontrolle einer gleichmäßigen Bewässerung"
   },
   {
     "slug": "welcher-regner-passt-zum-garten",
     "title": "Welcher Regner passt? Sprühdüse, Rotationsdüse oder Getrieberegner",
     "category": "Bewässerung",
     "service": "/bewaesserung",
-    "image": "/assets/optimized/irrigation-hero.webp",
+    "image": "/assets/gartenwissen-ai/welcher-regner-passt-zum-garten.webp",
     "week": "2026-08-10",
     "published": "2026-12-08",
     "modified": "2026-12-08",
@@ -65,14 +67,16 @@
       "Flächenform und Maße aufnehmen",
       "Reichweiten und Wasserbedarf der Düsen vergleichen",
       "Rasen und Pflanzflächen getrennt planen"
-    ]
+    ],
+    "imageGenerated": true,
+    "imageAlt": "Drei verschiedene Regnertypen auf einer Werkbank im Garten"
   },
   {
     "slug": "hunter-rain-bird-bewaesserung-planen",
     "title": "Hunter oder Rain Bird: Was eine gute Bewässerungsanlage ausmacht",
     "category": "Bewässerung",
     "service": "/bewaesserung",
-    "image": "/assets/optimized/irrigation-project-1.webp",
+    "image": "/assets/gartenwissen-ai/hunter-rain-bird-bewaesserung-planen.webp",
     "week": "2026-08-17",
     "published": "2026-12-08",
     "modified": "2026-12-08",
@@ -99,14 +103,16 @@
       "Wasserleistung unter Last prüfen",
       "Modelle und Anschlüsse dokumentieren",
       "Bedienung und Einwinterung bei der Übergabe klären"
-    ]
+    ],
+    "imageGenerated": true,
+    "imageAlt": "Gärtner bei der Planung einer Bewässerungsanlage an einem Ventilkasten"
   },
   {
     "slug": "smarte-bewaesserung-sensoren-autonome-steuerung",
     "title": "Smarte Bewässerung: Was Sensoren und automatische Steuerungen leisten",
     "category": "Bewässerung",
     "service": "/bewaesserung",
-    "image": "/assets/optimized/irrigation-project-3.webp",
+    "image": "/assets/gartenwissen-ai/smarte-bewaesserung-sensoren-autonome-steuerung.webp",
     "week": "2026-08-24",
     "published": "2026-12-08",
     "modified": "2026-12-08",
@@ -133,14 +139,16 @@
       "App-Fernzugriff und Sensorfunktionen getrennt vergleichen",
       "Sensorstandort bewusst wählen",
       "Manuelle Bedienung und Verhalten ohne Internet klären"
-    ]
+    ],
+    "imageGenerated": true,
+    "imageAlt": "Bodenfeuchtesensor neben einem Smartphone im Garten"
   },
   {
     "slug": "maehroboter-maehzeiten-schnitthoehe",
     "title": "Mähroboter im Spätsommer: Mähzeiten und Schnitthöhe sinnvoll wählen",
     "category": "Mähroboter",
     "service": "/maehroboter",
-    "image": "/assets/optimized/irrigation-project-3.webp",
+    "image": "/assets/gartenwissen-ai/maehroboter-maehzeiten-schnitthoehe.webp",
     "week": "2026-08-31",
     "published": "2026-12-08",
     "modified": "2026-12-08",
@@ -167,14 +175,16 @@
       "Zeitplan nach Wachstum anpassen",
       "Messer und Engstellen prüfen",
       "Betrieb mit Gartenleben und Bewässerung abstimmen"
-    ]
+    ],
+    "imageGenerated": true,
+    "imageAlt": "Mähroboter auf einer sommerlichen Rasenfläche neben einem Staudenbeet"
   },
   {
     "slug": "rollrasen-vorteile-nachteile",
     "title": "Rollrasen oder Aussaat? Vorteile, Nachteile und die passende Entscheidung",
     "category": "Rollrasen",
     "service": "/rollrasen",
-    "image": "/assets/optimized/irrigation-project-3.webp",
+    "image": "/assets/gartenwissen-ai/rollrasen-vorteile-nachteile.webp",
     "week": "2026-09-07",
     "published": "2026-12-08",
     "modified": "2026-12-08",
@@ -201,14 +211,16 @@
       "Nutzungstermin realistisch planen",
       "Boden und Wasserzugang prüfen",
       "Pflege während der Anwuchsphase organisieren"
-    ]
+    ],
+    "imageGenerated": true,
+    "imageAlt": "Rollrasenrolle und Rasensaat zum Vergleich auf vorbereitetem Boden"
   },
   {
     "slug": "rollrasen-anwachsen-bewaessern",
     "title": "Frisch verlegten Rollrasen bewässern: Woran Sie gutes Anwachsen erkennen",
     "category": "Rollrasen",
     "service": "/rollrasen",
-    "image": "/assets/optimized/irrigation-project-3.webp",
+    "image": "/assets/gartenwissen-ai/rollrasen-anwachsen-bewaessern.webp",
     "week": "2026-09-14",
     "published": "2026-12-08",
     "modified": "2026-12-08",
@@ -235,14 +247,16 @@
       "Randbereiche und Fugen beobachten",
       "Feuchte unter der Grasnarbe prüfen",
       "Pflege nach der Verwurzelung anpassen"
-    ]
+    ],
+    "imageGenerated": true,
+    "imageAlt": "Angehobene Rollrasenkante mit feuchten Wurzeln und Erde"
   },
   {
     "slug": "hecke-pflegen-schnitt-planen",
     "title": "Hecke pflegen: Was vor einem Schnitt geklärt sein sollte",
     "category": "Heckenschnitt",
     "service": "/kontakt",
-    "image": "/assets/optimized/irrigation-project-3.webp",
+    "image": "/assets/gartenwissen-ai/hecke-pflegen-schnitt-planen.webp",
     "week": "2026-09-21",
     "published": "2026-12-08",
     "modified": "2026-12-08",
@@ -269,14 +283,16 @@
       "Formschnitt oder stärkeren Eingriff benennen",
       "Pflanzenart und Erreichbarkeit klären",
       "Tierquartiere und örtliche Vorgaben vorab prüfen"
-    ]
+    ],
+    "imageGenerated": true,
+    "imageAlt": "Gärtner bei der Begutachtung einer grünen Hecke"
   },
   {
     "slug": "bewaesserung-herbst-saisonal-anpassen",
     "title": "Bewässerung im Herbst: Sommerprogramme rechtzeitig zurücknehmen",
     "category": "Bewässerung",
     "service": "/bewaesserung",
-    "image": "/assets/optimized/irrigation-project-3.webp",
+    "image": "/assets/gartenwissen-ai/bewaesserung-herbst-saisonal-anpassen.webp",
     "week": "2026-09-28",
     "published": "2026-12-08",
     "modified": "2026-12-08",
@@ -303,14 +319,16 @@
       "Bodenfeuchte je Zone prüfen",
       "Tatsächliche Laufzeiten nach Änderungen kontrollieren",
       "Auffälligkeiten für Wartung und Winterpause notieren"
-    ]
+    ],
+    "imageGenerated": true,
+    "imageAlt": "Versenkregner zwischen taufeuchtem Rasen und Herbstlaub"
   },
   {
     "slug": "baumschnitt-richtig-planen",
     "title": "Baumschnitt planen: Warum weniger manchmal mehr ist",
     "category": "Baumarbeiten",
     "service": "/baumarbeiten",
-    "image": "/assets/baumarbeiten/baumarbeiten-3.webp",
+    "image": "/assets/gartenwissen-ai/baumschnitt-richtig-planen.webp",
     "week": "2026-10-05",
     "published": "2026-12-08",
     "modified": "2026-12-08",
@@ -337,14 +355,16 @@
       "Konkretes Pflegeziel beschreiben",
       "Baum und Umgebung fotografieren",
       "Schnittumfang und Entsorgung im Angebot klären"
-    ]
+    ],
+    "imageGenerated": true,
+    "imageAlt": "Gärtner prüft die Äste eines Apfelbaums vor dem Baumschnitt"
   },
   {
     "slug": "totholz-im-baum-erkennen",
     "title": "Totholz im Baum: Wann eine genauere Einschätzung sinnvoll ist",
     "category": "Baumarbeiten",
     "service": "/baumarbeiten",
-    "image": "/assets/baumarbeiten/baumarbeiten-3.webp",
+    "image": "/assets/gartenwissen-ai/totholz-im-baum-erkennen.webp",
     "week": "2026-10-12",
     "published": "2026-12-08",
     "modified": "2026-12-08",
@@ -371,14 +391,16 @@
       "Gesamtbaum und betroffenen Bereich dokumentieren",
       "Nutzung unter der Krone beschreiben",
       "Lose oder gebrochene Äste nicht selbst lösen"
-    ]
+    ],
+    "imageGenerated": true,
+    "imageAlt": "Abgestorbener Ast zwischen belaubten Ästen in einer Baumkrone"
   },
   {
     "slug": "bewaesserungsanlage-winterfest-machen",
     "title": "Bewässerungsanlage winterfest machen: Mehr als den Wasserhahn schließen",
     "category": "Bewässerung",
     "service": "/wartung",
-    "image": "/assets/optimized/irrigation-project-1.webp",
+    "image": "/assets/gartenwissen-ai/bewaesserungsanlage-winterfest-machen.webp",
     "week": "2026-10-19",
     "published": "2026-12-08",
     "modified": "2026-12-08",
@@ -405,14 +427,16 @@
       "Leitungen und Zubehör vollständig erfassen",
       "Entleerung auf die Anlage abstimmen lassen",
       "Winterzustand und Auffälligkeiten dokumentieren"
-    ]
+    ],
+    "imageGenerated": true,
+    "imageAlt": "Bewässerungsventile und abgenommener Schlauch bei der Wintervorbereitung"
   },
   {
     "slug": "maehroboter-winter-einlagern",
     "title": "Mähroboter im Winter einlagern: Reinigung, Akku und Ladestation",
     "category": "Mähroboter",
     "service": "/maehroboter",
-    "image": "/assets/optimized/irrigation-project-3.webp",
+    "image": "/assets/gartenwissen-ai/maehroboter-winter-einlagern.webp",
     "week": "2026-10-26",
     "published": "2026-12-08",
     "modified": "2026-12-08",
@@ -439,14 +463,16 @@
       "Modellanleitung für Reinigung und Akku bereitlegen",
       "Anschlüsse vor dem Abbau fotografieren",
       "Trockenen und geeigneten Lagerplatz wählen"
-    ]
+    ],
+    "imageGenerated": true,
+    "imageAlt": "Gereinigter Mähroboter auf einer Werkbank zur Wintereinlagerung"
   },
   {
     "slug": "garten-winterfest-checkliste",
     "title": "Den Garten winterfest machen: Eine Checkliste ohne unnötiges Aufräumen",
     "category": "Gartenpflege",
     "service": "/wartung",
-    "image": "/assets/optimized/irrigation-project-3.webp",
+    "image": "/assets/gartenwissen-ai/garten-winterfest-checkliste.webp",
     "week": "2026-11-02",
     "published": "2026-12-08",
     "modified": "2026-12-08",
@@ -473,14 +499,16 @@
       "Wassertechnik frostsicher vorbereiten",
       "Wege und Abläufe freihalten",
       "Pflanzenschutz nach tatsächlichem Bedarf wählen"
-    ]
+    ],
+    "imageGenerated": true,
+    "imageAlt": "Mit Jute geschützte Kübelpflanzen auf einer herbstlichen Terrasse"
   },
   {
     "slug": "laub-rasen-herbst-winter",
     "title": "Laub auf dem Rasen: Was weg sollte und was bleiben darf",
     "category": "Gartenpflege",
     "service": "/rollrasen",
-    "image": "/assets/optimized/irrigation-project-3.webp",
+    "image": "/assets/gartenwissen-ai/laub-rasen-herbst-winter.webp",
     "week": "2026-11-09",
     "published": "2026-12-08",
     "modified": "2026-12-08",
@@ -507,14 +535,16 @@
       "Rasen von geschlossenen Laubdecken befreien",
       "Abläufe und Wege kontrollieren",
       "Laubhaufen vor dem Versetzen auf Tiere prüfen"
-    ]
+    ],
+    "imageGenerated": true,
+    "imageAlt": "Laubrechen neben einem Haufen bunter Blätter auf dem Rasen"
   },
   {
     "slug": "baumarbeiten-winter-vorbereitung",
     "title": "Baumarbeiten im Winter vorbereiten: Diese Angaben helfen beim Angebot",
     "category": "Baumarbeiten",
     "service": "/baumarbeiten",
-    "image": "/assets/baumarbeiten/baumarbeiten-3.webp",
+    "image": "/assets/gartenwissen-ai/baumarbeiten-winter-vorbereitung.webp",
     "week": "2026-11-16",
     "published": "2026-12-08",
     "modified": "2026-12-08",
@@ -541,14 +571,16 @@
       "Gesamtansicht und Zugangsweg fotografieren",
       "Gewünschte Maßnahme klar benennen",
       "Abtransport und notwendige Freigaben abstimmen"
-    ]
+    ],
+    "imageGenerated": true,
+    "imageAlt": "Zwei Fachkräfte begutachten vom Boden aus einen kahlen Baum im Winter"
   },
   {
     "slug": "maehroboter-ohne-begrenzungskabel",
     "title": "Mähroboter ohne Begrenzungskabel: Passt das zu Ihrem Grundstück?",
     "category": "Mähroboter",
     "service": "/maehroboter",
-    "image": "/assets/optimized/irrigation-project-3.webp",
+    "image": "/assets/gartenwissen-ai/maehroboter-ohne-begrenzungskabel.webp",
     "week": "2026-11-23",
     "published": "2026-12-08",
     "modified": "2026-12-08",
@@ -575,14 +607,16 @@
       "Grundstück mit Engstellen skizzieren",
       "Anforderungen des konkreten Navigationssystems prüfen",
       "Station, Nebenflächen und laufende Pflege einplanen"
-    ]
+    ],
+    "imageGenerated": true,
+    "imageAlt": "Kabelloser Mähroboter auf einer geschwungenen Rasenfläche"
   },
   {
     "slug": "bewaesserung-im-winter-planen",
     "title": "Bewässerung für das nächste Frühjahr planen: Jetzt die Grundlagen klären",
     "category": "Bewässerung",
     "service": "/bewaesserung",
-    "image": "/assets/optimized/irrigation-project-1.webp",
+    "image": "/assets/gartenwissen-ai/bewaesserung-im-winter-planen.webp",
     "week": "2026-11-30",
     "published": "2026-12-08",
     "modified": "2026-12-08",
@@ -609,14 +643,16 @@
       "Flächenplan mit geplanten Änderungen erstellen",
       "Wasserquelle und Leitungswege dokumentieren",
       "Einweisung und Wartung im Angebot berücksichtigen"
-    ]
+    ],
+    "imageGenerated": true,
+    "imageAlt": "Bewässerungsplanung mit Gartenzeichnung und Bauteilen am Schreibtisch"
   },
   {
     "slug": "garten-im-dezember-wintercheck",
     "title": "Garten im Dezember: Der kurze Wintercheck für Rasen, Bäume und Technik",
     "category": "Gartenpflege",
     "service": "/wartung",
-    "image": "/assets/optimized/irrigation-project-3.webp",
+    "image": "/assets/gartenwissen-ai/garten-im-dezember-wintercheck.webp",
     "week": "2026-12-07",
     "published": "2026-12-08",
     "modified": "2026-12-08",
@@ -643,6 +679,8 @@
       "Frostvorbereitung und Abläufe prüfen",
       "Rasen bei Frost und Nässe schonen",
       "Auffälligkeiten und Frühjahrswünsche festhalten"
-    ]
+    ],
+    "imageGenerated": true,
+    "imageAlt": "Winterlicher Garten mit Raureif, Ziergräsern und kahlem Baum"
   }
 ]
