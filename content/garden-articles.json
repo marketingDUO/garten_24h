@@ -682,5 +682,46 @@
     ],
     "imageGenerated": true,
     "imageAlt": "Winterlicher Garten mit Raureif, Ziergräsern und kahlem Baum"
+  },
+  {
+    "slug": "immergruene-pflanzen-im-winter-giessen",
+    "title": "Immergrüne Pflanzen im Winter gießen: So vermeiden Sie Trockenschäden",
+    "category": "Gartenpflege",
+    "service": "/wartung",
+    "image": "/assets/gartenwissen-ai/immergruene-pflanzen-im-winter-giessen.webp",
+    "week": "2026-12-14",
+    "published": "2026-12-14",
+    "modified": "2026-12-14",
+    "intro": "Immergrüne Gehölze legen im Winter keine vollständige Pause ein. Über Blätter und Nadeln verlieren sie weiterhin Feuchtigkeit – besonders an sonnigen, windigen Standorten. An frostfreien Tagen kann gezieltes Gießen deshalb Trockenschäden vorbeugen.",
+    "sections": [
+      {
+        "heading": "Warum immergrüne Pflanzen auch im Winter Wasser brauchen",
+        "text": "Rhododendron, Kirschlorbeer, Eibe und andere immergrüne Gehölze behalten ihre Blätter oder Nadeln. Dadurch verdunsten sie selbst in der kalten Jahreszeit Wasser. Ist der Boden gefroren, können die Wurzeln kaum Feuchtigkeit aufnehmen. Längere trockene Phasen, Wintersonne und Wind verstärken dieses Missverhältnis."
+      },
+      {
+        "heading": "Den richtigen Zeitpunkt wählen",
+        "text": "Gießen Sie nur an einem frostfreien Tag, wenn der Boden aufgetaut und aufnahmefähig ist. Der späte Vormittag oder frühe Nachmittag ist meist günstiger als der Abend, weil überschüssige Feuchtigkeit vor der Nacht versickern kann. Steht ausreichend Bodenfeuchte zur Verfügung, ist zusätzliches Wasser nicht nötig."
+      },
+      {
+        "heading": "Langsam und direkt im Wurzelbereich gießen",
+        "text": "Geben Sie das Wasser langsam auf den Boden rund um die Pflanze, statt Blätter und Nadeln zu benetzen. So erreicht die Feuchtigkeit den Wurzelraum und läuft nicht oberflächlich davon. Bei sehr trockenem Boden hilft es, in zwei kleineren Durchgängen zu gießen und zwischendurch einziehen zu lassen."
+      },
+      {
+        "heading": "Kübelpflanzen und geschützte Standorte beachten",
+        "text": "Immergrüne Pflanzen in Kübeln verfügen nur über einen begrenzten Wasservorrat. Auch unter Dachüberständen oder an Hauswänden gelangt wenig Niederschlag in den Wurzelbereich. Prüfen Sie dort die Erde häufiger mit dem Finger. Der Topf braucht einen freien Ablauf, damit keine Staunässe entsteht."
+      },
+      {
+        "heading": "Trockenschäden nicht mit Frostschäden verwechseln",
+        "text": "Eingerollte, matte oder braune Blätter können auf Trockenstress hinweisen, haben aber auch andere Ursachen. Kontrollieren Sie zuerst Bodenfeuchte, Standort und Entwässerung. Gießen Sie nicht automatisch nach, wenn die Erde bereits nass ist. Bei anhaltenden oder starken Schäden lohnt sich eine fachliche Einschätzung."
+      }
+    ],
+    "checklist": [
+      "Nur bei aufgetautem, frostfreiem Boden gießen",
+      "Wasser langsam direkt in den Wurzelbereich geben",
+      "Kübel und Standorte unter Dachüberständen kontrollieren",
+      "Staunässe und routinemäßiges Übergießen vermeiden"
+    ],
+    "imageGenerated": true,
+    "imageAlt": "Gärtnerin gießt an einem frostfreien Wintertag einen immergrünen Rhododendron im Wurzelbereich"
   }
 ]
