@@ -723,5 +723,46 @@
     ],
     "imageGenerated": true,
     "imageAlt": "Gärtnerin gießt an einem frostfreien Wintertag einen immergrünen Rhododendron im Wurzelbereich"
+  },
+  {
+    "slug": "hecken-im-winter-schnee-streusalz-trockenheit",
+    "title": "Hecken im Winter schützen: Was bei Schnee, Streusalz und Trockenheit hilft",
+    "category": "Heckenschnitt",
+    "service": "/kontakt",
+    "image": "/assets/gartenwissen-ai/hecken-im-winter-schnee-streusalz-trockenheit.webp",
+    "week": "2026-12-21",
+    "published": "2026-12-21",
+    "modified": "2026-12-21",
+    "intro": "Im Winter brauchen Hecken meist keinen Schnitt, aber gelegentlich Aufmerksamkeit. Nasser Schnee, salzhaltiges Spritzwasser und trockene Frostperioden können besonders immergrüne Bestände belasten. Mit wenigen Kontrollen lassen sich Schäden oft früh erkennen.",
+    "sections": [
+      {
+        "heading": "Schneelast im Blick behalten",
+        "text": "Lockerer Pulverschnee ist für eine dichte Hecke meist unproblematisch. Schwerer, nasser Schnee kann Zweige dagegen auseinanderdrücken oder dauerhaft verformen. Kontrollieren Sie die Hecke nach kräftigem Schneefall vom Boden aus. Lose Auflagen lassen sich mit einem weichen Besen behutsam von unten nach oben abstreifen. Auf gefrorene Äste sollte nicht geschlagen oder stark gedrückt werden."
+      },
+      {
+        "heading": "Gefährdete Bereiche freihalten",
+        "text": "Biegen sich größere Äste in Richtung Gehweg, Einfahrt oder Parkplatz, sollte der Bereich vorsorglich freigehalten werden. Entfernen Sie keine verspannten oder angebrochenen Teile auf eigene Faust. Bei hohen Hecken, schwer erreichbaren Stellen oder erkennbaren Brüchen ist eine fachliche Einschätzung der sichere nächste Schritt."
+      },
+      {
+        "heading": "Streusalz von der Hecke fernhalten",
+        "text": "Hecken an Straßen und Zufahrten bekommen im Winter häufig salzhaltiges Spritzwasser oder belasteten Räumschnee ab. Lagern Sie diesen Schnee nicht direkt am Wurzelbereich ab. Eine niedrige, durchlässige Abgrenzung kann empfindliche Pflanzen zusätzlich vor direktem Spritzwasser schützen, ohne die Luftzirkulation zu behindern."
+      },
+      {
+        "heading": "Immergrüne Hecken auf Trockenheit prüfen",
+        "text": "Eibe, Thuja und andere immergrüne Hecken verdunsten auch im Winter Feuchtigkeit. Stehen sie windig, sonnig oder unter einem Dachüberstand, kann der Boden trotz kalter Witterung trocken werden. Prüfen Sie an frostfreien Tagen die Erde. Ist sie aufgetaut und deutlich trocken, wird langsam im Wurzelbereich gegossen. Nasse oder gefrorene Böden brauchen kein zusätzliches Wasser."
+      },
+      {
+        "heading": "Schäden dokumentieren und den Schnitt planen",
+        "text": "Verfärbte Triebe, aufgerissene Astgabeln und dauerhaft auseinandergefallene Bereiche sollten fotografiert und beobachtet werden. Ein sofortiger Formschnitt bei Frost ist keine gute Standardlösung. Warten Sie für die weitere Planung den Zustand nach der Frostperiode ab und berücksichtigen Sie Pflanzenart, Witterung sowie mögliche Tierquartiere."
+      }
+    ],
+    "checklist": [
+      "Nassen Schnee vorsichtig und nur vom Boden aus entlasten",
+      "Bereiche unter gebogenen oder gebrochenen Ästen freihalten",
+      "Räumschnee mit Streusalz nicht am Wurzelbereich lagern",
+      "Immergrüne Hecken an frostfreien Tagen auf Trockenheit prüfen"
+    ],
+    "imageGenerated": true,
+    "imageAlt": "Gärtner entfernt an einem Wintertag vorsichtig frischen Schnee mit einem weichen Besen von einer immergrünen Hecke"
   }
 ]
