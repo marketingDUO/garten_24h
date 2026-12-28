@@ -764,5 +764,46 @@
     ],
     "imageGenerated": true,
     "imageAlt": "Gärtner entfernt an einem Wintertag vorsichtig frischen Schnee mit einem weichen Besen von einer immergrünen Hecke"
+  },
+  {
+    "slug": "maehroboter-engstellen-rasenflaechen-verbinden",
+    "title": "Mähroboter: Engstellen und Übergänge zwischen Rasenflächen planen",
+    "category": "Mähroboter",
+    "service": "/maehroboter",
+    "image": "/assets/gartenwissen-ai/maehroboter-engstellen-rasenflaechen-verbinden.webp",
+    "week": "2026-12-28",
+    "published": "2026-12-28",
+    "modified": "2026-12-28",
+    "intro": "Zwei Rasenflächen, ein schmaler Durchgang: Ob ein Mähroboter beide Bereiche selbstständig erreicht, hängt oft an wenigen Stellen. Im Winter lässt sich die Strecke gut vermessen und fürs Frühjahr vorbereiten. Entscheidend sind die tatsächlich nutzbare Breite, die Übergänge und die Rückfahrt zur Ladestation.",
+    "sections": [
+      {
+        "heading": "Die schmalste Stelle messen",
+        "text": "Messen Sie die freie Breite dort, wo der Roboter tatsächlich fahren soll. Eine vorspringende Beetkante, ein Torpfosten oder ein überhängender Strauch kann den Weg stärker einengen, als es auf dem Gartenplan aussieht. Notieren Sie auch die Länge des Durchgangs und ob der Roboter direkt davor oder dahinter abbiegen muss."
+      },
+      {
+        "heading": "Pflaster, Kanten und Gefälle getrennt prüfen",
+        "text": "Ein kurzer, ebener Pflasterweg kann zwei Rasenflächen verbinden. Prüfen Sie beide Übergänge auf Absätze, lose Steine und tiefe Fugen. Notieren Sie zusätzlich das Gefälle in Fahrtrichtung und zur Seite. Ein Durchgang, der trocken gut befahrbar wirkt, kann bei Nässe rutschig werden; achten Sie deshalb auf Stellen, an denen Wasser stehen bleibt."
+      },
+      {
+        "heading": "Fahrbreite und Einrichtung am Modell abgleichen",
+        "text": "Die Breite des Geräts allein reicht als Maß nicht aus. Je nach Modell braucht der Roboter seitlichen Abstand oder eine bestimmte Führung durch den Durchgang. Vergleichen Sie die Maße mit den Vorgaben für Ihr Gerät. Prüfen Sie bei einem Kabelsystem die erforderliche Kabelführung und bei einem kartengesteuerten System, wie Flächen und Verbindungswege eingerichtet werden."
+      },
+      {
+        "heading": "Auch den Rückweg zur Ladestation einzeichnen",
+        "text": "Skizzieren Sie die Strecke von der Ladestation über den Durchgang bis zur hinteren Fläche und zurück. Markieren Sie Tore, die im Alltag geschlossen sind, und Wege zum öffentlichen Bereich. Kann der Roboter eine Fläche nicht zuverlässig selbst erreichen, prüfen Sie, ob Ihr Modell sie als separat bediente Nebenfläche unterstützt. Das kann sinnvoller sein als ein Umbau für einen selten genutzten Streifen."
+      },
+      {
+        "heading": "Im Frühjahr eine begleitete Probefahrt machen",
+        "text": "Vermessen und planen können Sie schon jetzt. Testen Sie die Strecke erst, wenn Rasen und Übergänge trocken, aufgetaut und tragfähig sind. Beobachten Sie die Fahrt in beide Richtungen und die Rückkehr zur Station. Bleibt das Gerät immer an derselben Kante hängen oder bricht es die Fahrt an derselben Ecke ab, lässt sich die Ursache gezielter beheben."
+      }
+    ],
+    "checklist": [
+      "Schmalste nutzbare Breite und Länge des Übergangs messen",
+      "Absätze, Gefälle und Pfützenstellen markieren",
+      "Vorgaben für das eigene Modell mit den Maßen vergleichen",
+      "Hin- und Rückfahrt bei geeigneten Bedingungen beobachten"
+    ],
+    "imageGenerated": true,
+    "imageAlt": "Mähroboter neben einem gepflasterten Durchgang zwischen zwei Rasenflächen mit Raureif"
   }
 ]
